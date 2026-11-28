@@ -2,7 +2,7 @@
 
 > **Projet en cours.** Le prototype ne fonctionne pas encore de bout en bout : la liaison Bluetooth directe entre la montre et le téléphone reste à résoudre. Cette page décrit l'objectif, ce qui a été vérifié sur le vrai matériel et ce qui bloque.
 
-Logpose enregistre ma position **une fois par heure** sur une montre **Garmin fenix 7**, en tâche de fond. Les positions sont **chiffrées sur la montre** et récupérées par une **app Android** quand le téléphone est à portée.
+Logpose enregistre la position **une fois par heure** sur une montre **Garmin fenix 7**, en tâche de fond. Les positions sont **chiffrées sur la montre** et récupérées par une **app Android** quand le téléphone est à portée.
 
 ## Les contraintes
 
@@ -18,7 +18,7 @@ Logpose enregistre ma position **une fois par heure** sur une montre **Garmin fe
 - Numéros de séquence, accusé de réception signé par le téléphone, purge des points anciens.
 - L'annonce Bluetooth est publique, n'importe qui peut s'y connecter : la sécurité repose sur le chiffrement et les signatures, pas sur le lien.
 
-## Où j'en suis
+## État d'avancement
 
 | Brique | État |
 |---|---|
